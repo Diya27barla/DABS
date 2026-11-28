@@ -27,6 +27,10 @@ The project consists of two developed subsystems:
 | SOS Button | Emergency alert activation |
 | ACK Button | Alert acknowledgement |
 
+<img width="982" height="722" alt="image" src="https://github.com/user-attachments/assets/bd4230db-4be6-4a5a-b27d-2952c7e63f34" />
+<img width="1347" height="382" alt="image" src="https://github.com/user-attachments/assets/da64d349-f417-4c20-af7d-0b9ba57b0603" />
+
+
 ### Implemented Features
 
 - Real-time sensor acquisition and local processing using ESP32.
@@ -93,6 +97,11 @@ The individual model predictions are combined using weighted probability fusion.
 - Multithreaded processing for camera, microphone, speech recognition, and emotion analysis.
 - Emotion logging for registered users.
 - Caregiver email notifications based on repeated sadness or anger detections.
+<img width="637" height="617" alt="Screenshot 2026-11-28 190943" src="https://github.com/user-attachments/assets/fa2f3872-858f-4ab8-ab9d-986fd8d7e40e" />
+<img width="511" height="413" alt="Screenshot 2026-11-28 190825" src="https://github.com/user-attachments/assets/288c7778-83ca-45c7-9965-8e929373a64b" />
+<img width="1358" height="670" alt="image" src="https://github.com/user-attachments/assets/11e0bee1-56fd-4998-a857-e4d4aadbab96" />
+
+
 
 ### Privacy
 
@@ -139,6 +148,11 @@ The individual model predictions are combined using weighted probability fusion.
 - MPU6500-based fall/tipping detection uses threshold-based logic and requires further validation.
 - The IR sensor detects bed occupancy and exit, not sleep quality.
 - Further integration of the two subsystems remains future work.
+
+<img width="517" height="447" alt="image" src="https://github.com/user-attachments/assets/e4ca8e70-b2b1-4656-a0ed-abae89d63caf" />
+<img width="537" height="397" alt="image" src="https://github.com/user-attachments/assets/39a0e4da-a8a2-4ffd-ae35-b3dee9ece3c3" />
+<img width="530" height="390" alt="image" src="https://github.com/user-attachments/assets/50e01fc4-b2fd-4b04-8507-20e4af178157" />
+
 
 ## 5. Future Scope
 
